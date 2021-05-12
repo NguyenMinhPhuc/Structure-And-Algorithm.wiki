@@ -1,1 +1,1 @@
-[dfasdfasdfadsf](https://codelearn.io/sharing/lo-trinh-hoc-cau-truc-du-lieu-va-giai-thuat-phan-1)
+[Chương 1: Giới thiệu về cấu trúc dữ liệu và giải thuật](https://github.com/NguyenMinhPhuc/Structure-And-Algorithm/wiki/Ch%C6%B0%C6%A1ng-01:-Gi%E1%BB%9Bi-thi%E1%BB%87u-C%E1%BA%A5u-tr%C3%BAc-d%E1%BB%AF-li%E1%BB%87u-v%C3%A0-gi%E1%BA%A3i-thu%E1%BA%ADt)
